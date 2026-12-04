@@ -1,0 +1,20 @@
+# Data / environments — not tracked in this write-up repo
+celloracle_env/
+*.rds
+*.pkl
+*.mtx
+*.tsv
+*.tsv.gz
+*.tbi
+*.loom
+*.h5ad
+*.feather
+outputs/
+scATACseq/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
